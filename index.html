@@ -210,7 +210,10 @@
                 <button onclick="switchTab('panggilan')" id="tab-panggilan" class="nav-btn px-2 py-3 text-xs sm:text-sm font-medium border-b-[3px] border-transparent text-blue-100 hover:text-white whitespace-nowrap transition">
                     Panggilan Hakim
                 </button>
-                <button onclick="switchTab('simulasi')" id="tab-simulasi" class="nav-btn px-2 py-3 text-xs sm:text-sm font-medium border-b-[3px] border-transparent text-blue-100 hover:text-white whitespace-nowrap transition">
+                <button onclick="switchTab('hierarki')" id="tab-hierarki" class="nav-btn px-2 py-3 text-xs sm:text-sm font-medium border-b-[3px] border-transparent text-blue-100 hover:text-white whitespace-nowrap transition">
+                    Hierarki Mahkamah
+                </button>
+				<button onclick="switchTab('simulasi')" id="tab-simulasi" class="nav-btn px-2 py-3 text-xs sm:text-sm font-medium border-b-[3px] border-transparent text-blue-100 hover:text-white whitespace-nowrap transition">
                     Semakan & Kuiz
                 </button>
                 <button onclick="switchTab('rujukan')" id="tab-rujukan" class="nav-btn px-2 py-3 text-xs sm:text-sm font-medium border-b-[3px] border-transparent text-blue-100 hover:text-white whitespace-nowrap transition">
@@ -424,6 +427,85 @@
                 </div>
             </div>
         </section>
+		<!-- =====================================================================
+     MODUL BARU: HIERARKI MAHKAMAH MALAYSIA
+====================================================================== -->
+<section id="module-hierarki" class="module-section hidden fade-in space-y-6">
+    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+        <div class="border-b border-slate-100 pb-4 mb-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-jim-gold">Modul Tambahan • Struktur Kehakiman</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-jim-navy mt-0.5">Hierarki Mahkamah Malaysia</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                Rujukan visual dan ringkasan peringkat mahkamah di Malaysia serta aplikasi sistem duluan mengikat (<em>stare decisis</em>).
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- Paparan Imej -->
+            <div class="lg:col-span-7 bg-slate-50 rounded-2xl p-3 sm:p-4 border border-slate-200">
+                <img src="hieraki mahkamah.jpeg" alt="Hierarki Mahkamah Malaysia" class="w-full h-auto rounded-xl shadow-sm object-contain">
+                <p class="text-[11px] text-slate-500 text-center mt-2">
+                    Rajah: Hierarki Mahkamah Malaysia (Mahkamah Atasan, Mahkamah Bawahan & Mahkamah Khas)
+                </p>
+            </div>
+
+            <!-- Ringkasan Bahasa Melayu -->
+            <div class="lg:col-span-5 space-y-4 text-xs sm:text-sm text-slate-700">
+                <p class="leading-relaxed">
+                    Imej tersebut memaparkan <strong>Hierarki Mahkamah Malaysia</strong> yang terbahagi kepada dua peringkat utama serta sebuah mahkamah khas yang berasingan:
+                </p>
+
+                <!-- Mahkamah Atasan -->
+                <div class="p-4 rounded-xl bg-blue-50/70 border border-blue-200">
+                    <h3 class="font-bold text-jim-navy text-sm mb-2 flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-jim-royal"></span>
+                        Mahkamah Atasan
+                    </h3>
+                    <ol class="list-decimal pl-5 space-y-1 text-slate-700">
+                        <li><strong>Mahkamah Persekutuan</strong></li>
+                        <li><strong>Mahkamah Rayuan</strong></li>
+                        <li><strong>Mahkamah Tinggi di Malaya / Sabah Sarawak</strong></li>
+                    </ol>
+                </div>
+
+                <!-- Mahkamah Bawahan -->
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-bold text-jim-navy text-sm mb-2 flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+                        Mahkamah Bawahan
+                    </h3>
+                    <ol start="4" class="list-decimal pl-5 space-y-1 text-slate-700">
+                        <li><strong>Mahkamah Sesyen</strong></li>
+                        <li><strong>Mahkamah Majistret</strong></li>
+                    </ol>
+                </div>
+
+                <!-- Mahkamah Khas -->
+                <div class="p-4 rounded-xl bg-purple-50/70 border border-purple-200">
+                    <h3 class="font-bold text-purple-950 text-sm mb-1.5 flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-purple-700"></span>
+                        Mahkamah Khas
+                    </h3>
+                    <p class="text-xs leading-relaxed text-purple-900">
+                        Beroperasi secara berasingan di bawah <strong>Perkara 182 Perlembagaan Persekutuan</strong> (<em>Per 182 PP</em>) untuk mengendalikan prosiding terhadap Yang di-Pertuan Agong (YdPA) dan Raja-raja Negeri.
+                    </p>
+                </div>
+
+                <!-- Tujuan Hierarki -->
+                <div class="p-4 rounded-xl bg-amber-50/70 border border-amber-200">
+                    <h3 class="font-bold text-amber-950 text-sm mb-1.5 flex items-center gap-2">
+                        <i class="fas fa-balance-scale text-jim-gold"></i>
+                        Tujuan Hierarki
+                    </h3>
+                    <ul class="list-disc pl-5 space-y-1 text-xs text-amber-950">
+                        <li>Membolehkan rayuan dibuat ke mahkamah yang lebih tinggi.</li>
+                        <li>Mengaplikasikan sistem <strong>duluan mengikat</strong> (<em>binding precedent / stare decisis</em>).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
         <!-- =====================================================================
              MODUL 2: TATACARA MEMASUKI & KELUAR MAHKAMAH
@@ -803,176 +885,99 @@
                     </div>
                 </div>
 
-                <!-- Alert Nota Penting -->
-                <div class="bg-amber-50 border-l-4 border-jim-amber p-4 rounded-r-xl mb-6 flex items-start gap-3">
-                    <i class="fas fa-exclamation-triangle text-jim-gold text-lg mt-0.5"></i>
-                    <div class="text-xs sm:text-sm text-amber-950">
-                        <p class="font-bold">Protokol Rasmi Panggilan Hakim di Malaysia:</p>
-                        <p class="mt-0.5">
-                            • Di <strong>Mahkamah Rendah (Mahkamah Majistret & Mahkamah Sesyen)</strong>: Panggilan rasmi yang tepat (lisan dan penulisan) ialah <strong>"Tuan"</strong> (Lelaki) atau <strong>"Puan"</strong> (Perempuan) / <em>"Your Honour"</em>. <em>(Nota: Dalam amalan lisan semasa, "Yang Arif" turut digunakan secara meluas kepada Hakim Mahkamah Sesyen sebagai tanda penghormatan, namun dalam penulisan rasmi kekalkan "Tuan/Puan").</em><br>
-                            • Di <strong>Mahkamah Atasan (Mahkamah Tinggi, Mahkamah Rayuan & Mahkamah Persekutuan)</strong>: Gunakan <strong>"Yang Arif" (YA)</strong> atau <strong>"Yang Amat Arif" (YAA)</strong> / <em>"My Lord / My Lady"</em>.
-                        </p>
-                    </div>
-                </div>
+               <!-- =====================================================================
+     KOMPONEN: SALUTASI RASMI HAKIM (SURAT PEKELILING 13 SEPTEMBER 1988)
+====================================================================== -->
+<div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-5">
+    
+    <!-- Tajuk Bahagian -->
+    <div class="border-b border-slate-100 pb-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-jim-gold">Protokol Rasmi • Panggilan Hormat</span>
+            <h3 class="text-lg sm:text-xl font-extrabold text-jim-navy mt-0.5">
+                Panggilan Salutasi Hakim Yang Betul
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                Berdasarkan <strong>Surat Pekeliling bertarikh 13 September 1988</strong>, penggunaan panggilan lama <span class="text-red-600 line-through font-semibold">"My Lord"</span> dan <span class="text-red-600 line-through font-semibold">"Your Honour"</span> telah digantikan dengan salutasi rasmi berikut:
+            </p>
+        </div>
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold bg-blue-50 text-jim-royal border border-blue-200 px-3 py-1.5 rounded-lg self-start shrink-0">
+            <i class="fas fa-gavel"></i> Pekeliling 1988
+        </span>
+    </div>
 
-                <!-- Kad Hierarki Mahkamah -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="courtsGrid">
-                    
-                    <!-- 1. Mahkamah Majistret -->
-                    <div class="court-card bg-slate-50 rounded-2xl p-5 border-2 border-jim-royal/30 hover:border-jim-royal shadow-sm transition flex flex-col justify-between" data-category="rendah">
-                        <div>
-                            <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-1 text-[11px] font-bold bg-blue-100 text-jim-royal rounded-md uppercase">Mahkamah Rendah</span>
-                                <span class="text-xs font-bold text-slate-400">Peringkat 1</span>
-                            </div>
-                            <h3 class="text-lg font-extrabold text-jim-navy mb-2">Mahkamah Majistret</h3>
-                            
-                            <div class="bg-white p-3.5 rounded-xl border border-blue-200 mb-3 text-center">
-                                <div class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold">Panggilan Lisan di Dewan</div>
-                                <div class="text-xl font-extrabold text-jim-royal mt-0.5">"TUAN" / "PUAN"</div>
-                                <div class="text-[11px] text-slate-500 mt-1">Bahasa Inggeris: <em>"Your Honour"</em></div>
-                            </div>
+    <!-- Jadual Salutasi Rasmi -->
+    <div class="overflow-x-auto border border-slate-200 rounded-xl">
+        <table class="min-w-full divide-y divide-slate-200 text-xs sm:text-sm">
+            <thead class="bg-jim-navy text-white">
+                <tr>
+                    <th class="px-4 py-3 text-left font-bold w-1/2">Jawatan / Peringkat Kehakiman</th>
+                    <th class="px-4 py-3 text-left font-bold w-1/2">Panggilan Salutasi Rasmi</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 bg-white text-slate-700">
+                <tr class="hover:bg-slate-50 transition">
+                    <td class="px-4 py-3 font-semibold text-jim-navy">
+                        <i class="fas fa-check-circle text-emerald-600 mr-2"></i>Ketua Hakim Negara
+                    </td>
+                    <td class="px-4 py-3">
+                        <span class="inline-block px-2.5 py-1 bg-purple-100 text-purple-900 font-bold rounded-md text-xs">Yang Amat Arif</span>
+                    </td>
+                </tr>
+                <tr class="bg-slate-50/50 hover:bg-slate-50 transition">
+                    <td class="px-4 py-3 font-semibold text-jim-navy">
+                        <i class="fas fa-check-circle text-emerald-600 mr-2"></i>Hakim Besar Malaya
+                    </td>
+                    <td class="px-4 py-3">
+                        <span class="inline-block px-2.5 py-1 bg-purple-100 text-purple-900 font-bold rounded-md text-xs">Yang Amat Arif</span>
+                    </td>
+                </tr>
+                <tr class="hover:bg-slate-50 transition">
+                    <td class="px-4 py-3 font-semibold text-jim-navy">
+                        <i class="fas fa-check-circle text-emerald-600 mr-2"></i>Hakim Mahkamah Tinggi <span class="text-xs font-normal text-slate-500">(termasuk PK)</span>
+                    </td>
+                    <td class="px-4 py-3">
+                        <span class="inline-block px-2.5 py-1 bg-indigo-100 text-indigo-900 font-bold rounded-md text-xs">Yang Arif</span>
+                    </td>
+                </tr>
+                <tr class="bg-slate-50/50 hover:bg-slate-50 transition">
+                    <td class="px-4 py-3 font-semibold text-jim-navy">
+                        <i class="fas fa-check-circle text-emerald-600 mr-2"></i>Penolong Kanan Pendaftar
+                    </td>
+                    <td class="px-4 py-3">
+                        <span class="inline-block px-2.5 py-1 bg-blue-100 text-jim-royal font-bold rounded-md text-xs">Tuan / Puan Pendaftar</span>
+                    </td>
+                </tr>
+                <tr class="hover:bg-slate-50 transition">
+                    <td class="px-4 py-3 font-semibold text-jim-navy">
+                        <i class="fas fa-check-circle text-emerald-600 mr-2"></i>Hakim Mahkamah Sesyen
+                    </td>
+                    <td class="px-4 py-3">
+                        <span class="inline-block px-2.5 py-1 bg-amber-100 text-amber-900 font-bold rounded-md text-xs">Tuan / Puan Hakim</span>
+                    </td>
+                </tr>
+                <tr class="bg-slate-50/50 hover:bg-slate-50 transition">
+                    <td class="px-4 py-3 font-semibold text-jim-navy">
+                        <i class="fas fa-check-circle text-emerald-600 mr-2"></i>Majistret
+                    </td>
+                    <td class="px-4 py-3">
+                        <span class="inline-block px-2.5 py-1 bg-blue-100 text-jim-royal font-bold rounded-md text-xs">Tuan / Puan Majistret</span>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 
-                            <div class="space-y-2 text-xs text-slate-600">
-                                <p><strong>Surat / Luar Mahkamah:</strong> Tuan Majistret / Puan Majistret.</p>
-                                <p><strong>Bidang Kuasa Lazim Imigresen:</strong> Seksyen 6(1)(c), Seksyen 15(1)(c), Seksyen 55B (menggaji ≤ 5 PATI), Seksyen 56(1)(d) Akta Imigresen 1959/63 & Akta Pasport 1966.</p>
-                            </div>
-                        </div>
-                        <div class="mt-4 pt-3 border-t border-slate-200">
-                            <button onclick="copyScript('Dengan izin Tuan, saya Pegawai Pendakwa daripada Jabatan Imigresen Malaysia hadir bagi pihak Pendakwa Raya.')" class="w-full text-xs font-semibold text-jim-royal hover:text-jim-navy flex items-center justify-center gap-1.5 py-1.5 bg-blue-50 rounded-lg">
-                                <i class="fas fa-copy"></i> Salin Contoh Ayat Pembukaan
-                            </button>
-                        </div>
-                    </div>
+    <!-- Kotak Amaran Larangan -->
+    <div class="bg-red-50/80 border-l-4 border-red-600 p-4 rounded-r-xl flex items-start gap-3">
+        <i class="fas fa-ban text-red-600 text-lg mt-0.5 shrink-0"></i>
+        <div class="text-xs sm:text-sm text-red-950 leading-relaxed">
+            <strong>Larangan Protokol:</strong> Jangan sesekali memanggil Mahkamah atau Hakim dengan kata ganti nama <strong>"awak"</strong> atau <strong>"You"</strong>.
+        </div>
+    </div>
 
-                    <!-- 2. Mahkamah Sesyen -->
-                    <div class="court-card bg-slate-50 rounded-2xl p-5 border-2 border-jim-gold/40 hover:border-jim-gold shadow-sm transition flex flex-col justify-between" data-category="rendah">
-                        <div>
-                            <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-1 text-[11px] font-bold bg-amber-100 text-amber-900 rounded-md uppercase">Mahkamah Rendah</span>
-                                <span class="text-xs font-bold text-slate-400">Peringkat 2</span>
-                            </div>
-                            <h3 class="text-lg font-extrabold text-jim-navy mb-2">Mahkamah Sesyen</h3>
-                            
-                            <div class="bg-white p-3.5 rounded-xl border border-amber-300 mb-3 text-center">
-                                <div class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold">Panggilan Rasmi (Protokol)</div>
-                                <div class="text-xl font-extrabold text-jim-gold mt-0.5">"TUAN" / "PUAN"</div>
-                                <div class="text-[11px] text-slate-500 mt-1">Bahasa Inggeris: <em>"Your Honour"</em><br><span class="text-[10px] text-slate-400">(Amalan lisan semasa: "Yang Arif" turut diterima)</span></div>
-                            </div>
-
-                            <div class="space-y-2 text-xs text-slate-600">
-                                <p><strong>Surat / Penulisan Rasmi:</strong> Tuan / Puan Hakim Mahkamah Sesyen <em>(Tanpa singkatan "YA")</em>.</p>
-                                <p><strong>Bidang Kuasa Lazim Imigresen:</strong> Kes berat seperti Seksyen 55A (membawa masuk PATI), Seksyen 55B (menggaji > 5 PATI), Seksyen 55E, atau kesalahan dengan denda tinggi / penjara melebihi 5 tahun.</p>
-                            </div>
-                        </div>
-                        <div class="mt-4 pt-3 border-t border-slate-200">
-                            <button onclick="copyScript('Dengan izin Tuan/Puan, saya Pegawai Pendakwa daripada Jabatan Imigresen Malaysia hadir bagi pihak Pendakwa Raya.')" class="w-full text-xs font-semibold text-amber-800 hover:text-amber-950 flex items-center justify-center gap-1.5 py-1.5 bg-amber-100/70 rounded-lg">
-                                <i class="fas fa-copy"></i> Salin Contoh Ayat Pembukaan
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- 3. Mahkamah Tinggi -->
-                    <div class="court-card bg-slate-50 rounded-2xl p-5 border border-slate-200 hover:border-jim-navy shadow-sm transition flex flex-col justify-between" data-category="atasan">
-                        <div>
-                            <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-1 text-[11px] font-bold bg-indigo-100 text-indigo-900 rounded-md uppercase">Mahkamah Atasan</span>
-                                <span class="text-xs font-bold text-slate-400">Peringkat 3</span>
-                            </div>
-                            <h3 class="text-lg font-extrabold text-jim-navy mb-2">Mahkamah Tinggi</h3>
-                            
-                            <div class="bg-white p-3.5 rounded-xl border border-indigo-200 mb-3 text-center">
-                                <div class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold">Panggilan Lisan di Dewan</div>
-                                <div class="text-xl font-extrabold text-jim-navy mt-0.5">"YANG ARIF"</div>
-                                <div class="text-[11px] text-slate-500 mt-1">Bahasa Inggeris: <em>"My Lord / My Lady"</em></div>
-                            </div>
-
-                            <div class="space-y-2 text-xs text-slate-600">
-                                <p><strong>Pesuruhjaya Kehakiman (JC):</strong> Turut dipanggil <strong>"Yang Arif"</strong>.</p>
-                                <p><strong>Bidang Kuasa Imigresen:</strong> Perbicaraan kes ATIPSOM 2007, rayuan jenayah dari Mahkamah Rendah, permohonan <em>Habeas Corpus</em> (tahanan depot), dan Semakan Kehakiman (dikendalikan oleh TPR / Peguam Persekutuan).</p>
-                            </div>
-                        </div>
-                        <div class="mt-4 pt-3 border-t border-slate-200">
-                            <div class="text-[11px] text-slate-500 italic text-center">Rujukan Hakim lain: "Yang Arif Hakim [Nama]..."</div>
-                        </div>
-                    </div>
-
-                    <!-- 4. Mahkamah Rayuan -->
-                    <div class="court-card bg-slate-50 rounded-2xl p-5 border border-slate-200 hover:border-jim-navy shadow-sm transition flex flex-col justify-between" data-category="atasan">
-                        <div>
-                            <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-1 text-[11px] font-bold bg-indigo-100 text-indigo-900 rounded-md uppercase">Mahkamah Atasan</span>
-                                <span class="text-xs font-bold text-slate-400">Peringkat 4</span>
-                            </div>
-                            <h3 class="text-lg font-extrabold text-jim-navy mb-2">Mahkamah Rayuan</h3>
-                            
-                            <div class="bg-white p-3.5 rounded-xl border border-indigo-200 mb-3 text-center">
-                                <div class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold">Panggilan Lisan Panel Hakim</div>
-                                <div class="text-xl font-extrabold text-jim-navy mt-0.5">"YANG ARIF"</div>
-                                <div class="text-[11px] text-slate-500 mt-1">Kolektif: <em>"Yang Arif-Yang Arif"</em></div>
-                            </div>
-
-                            <div class="space-y-2 text-xs text-slate-600">
-                                <p><strong>Panel Bersidang:</strong> Lazimnya 3 orang Hakim Mahkamah Rayuan (termasuk Presiden Mahkamah Rayuan jika mempengerusikan).</p>
-                                <p><strong>Bidang Kuasa:</strong> Mendengar rayuan keputusan kes jenayah dan sivil daripada Mahkamah Tinggi.</p>
-                            </div>
-                        </div>
-                        <div class="mt-4 pt-3 border-t border-slate-200">
-                            <div class="text-[11px] text-slate-500 italic text-center">Lokasi Utama: Istana Kehakiman, Putrajaya</div>
-                        </div>
-                    </div>
-
-                    <!-- 5. Mahkamah Persekutuan -->
-                    <div class="court-card bg-slate-50 rounded-2xl p-5 border border-slate-200 hover:border-jim-navy shadow-sm transition flex flex-col justify-between" data-category="atasan">
-                        <div>
-                            <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-1 text-[11px] font-bold bg-purple-100 text-purple-900 rounded-md uppercase">Mahkamah Tertinggi</span>
-                                <span class="text-xs font-bold text-slate-400">Peringkat 5</span>
-                            </div>
-                            <h3 class="text-lg font-extrabold text-jim-navy mb-2">Mahkamah Persekutuan</h3>
-                            
-                            <div class="bg-white p-3.5 rounded-xl border border-purple-200 mb-3 text-center">
-                                <div class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold">Panggilan Lisan Tertinggi</div>
-                                <div class="text-xl font-extrabold text-jim-navy mt-0.5">"YANG ARIF"</div>
-                                <div class="text-[11px] text-slate-500 mt-1">Ketua Hakim Negara & Panel Hakim</div>
-                            </div>
-
-                            <div class="space-y-2 text-xs text-slate-600">
-                                <p><strong>Panel Bersidang:</strong> Ketua Hakim Negara, Presiden Mahkamah Rayuan, Hakim Besar Malaya/Sabah & Sarawak, serta Hakim-Hakim Mahkamah Persekutuan.</p>
-                                <p><strong>Bidang Kuasa:</strong> Mahkamah rayuan tertinggi negara bagi rayuan dari Mahkamah Rayuan serta persoalan perlembagaan.</p>
-                            </div>
-                        </div>
-                        <div class="mt-4 pt-3 border-t border-slate-200">
-                            <div class="text-[11px] text-slate-500 italic text-center">Lokasi Utama: Istana Kehakiman, Putrajaya</div>
-                        </div>
-                    </div>
-
-                    <!-- 6. Pendaftar / Timbalan Pendaftar -->
-                    <div class="court-card bg-slate-50 rounded-2xl p-5 border border-slate-200 hover:border-jim-royal shadow-sm transition flex flex-col justify-between" data-category="rendah">
-                        <div>
-                            <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-1 text-[11px] font-bold bg-slate-200 text-slate-700 rounded-md uppercase">Pengurusan Kes</span>
-                                <span class="text-xs font-bold text-slate-400">Tambahan</span>
-                            </div>
-                            <h3 class="text-lg font-extrabold text-jim-navy mb-2">Pendaftar / Timbalan Pendaftar</h3>
-                            
-                            <div class="bg-white p-3.5 rounded-xl border border-slate-300 mb-3 text-center">
-                                <div class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold">Panggilan Lisan</div>
-                                <div class="text-xl font-extrabold text-slate-800 mt-0.5">"TUAN" / "PUAN"</div>
-                                <div class="text-[11px] text-slate-500 mt-1">Semasa Pengurusan Kes (e-Review / Kamar)</div>
-                            </div>
-
-                            <div class="space-y-2 text-xs text-slate-600">
-                                <p><strong>Peranan:</strong> Mengendalikan pengurusan kes (Case Management), permohonan reman tertentu atau urusan pentadbiran kehakiman di hadapan Penolong Kanan Pendaftar (SAR) atau Timbalan Pendaftar (DR).</p>
-                            </div>
-                        </div>
-                        <div class="mt-4 pt-3 border-t border-slate-200">
-                            <div class="text-[11px] text-slate-500 italic text-center">Gunakan sapaan sopan "Tuan / Puan"</div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
+</div>
+</div>
         </section>
 
         <!-- =====================================================================
@@ -1135,171 +1140,258 @@
             </div>
 
             <!-- Grid Perundangan Utama (Statut) -->
-            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-                <h3 class="text-base sm:text-lg font-bold text-jim-navy mb-4 flex items-center gap-2">
-                    <i class="fas fa-balance-scale text-jim-royal"></i>
-                    <span>1. Statut & Perundangan Utama Pendakwaan Imigresen</span>
-                </h3>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                    
-                    <!-- AKTA 1: AKTA IMIGRESEN 1959/63 (DILAMPIRKAN DOKUMEN PDF & RINGKASAN) -->
-                    <div class="p-4 rounded-xl bg-blue-50/70 border-2 border-jim-royal/40 hover:border-jim-royal transition flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-2">
-                                <div class="flex items-center gap-1.5">
-                                    <span class="text-[11px] font-bold bg-jim-navy text-white px-2 py-0.5 rounded">AKTA 155</span>
-                                    <span class="text-[10px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">PDF DILAMPIRKAN</span>
-                                </div>
-                                <i class="fas fa-gavel text-jim-royal text-xs"></i>
-                            </div>
-                            <h4 class="font-bold text-jim-navy text-sm mb-1.5">Akta Imigresen 1959/63</h4>
-                            <p class="text-xs text-slate-700 leading-relaxed mb-3">
-                                <em>Laws of Malaysia Act 155 (Immigration Act 1959/63 — Reprint 2006)</em>. Mengandungi 7 Bahagian & 74 Seksyen termasuk s.6(1)(c), s.15(1)(c), s.36, s.40A, s.55A–55E, dan s.56(1)(d).
-                            </p>
-                        </div>
-                        <div class="pt-2.5 border-t border-blue-200/80 space-y-2">
-                            <div class="flex items-center justify-between text-[11px]">
-                                <span class="text-slate-600 font-medium"><i class="fas fa-file-pdf text-red-600 mr-1"></i>69 Muka Surat</span>
-                                <button onclick="copyScript('Akta Imigresen 1959/63 (Akta 155)')" class="text-jim-royal font-semibold hover:underline">
-                                    <i class="fas fa-copy mr-1"></i>Salin Nama
-                                </button>
-                            </div>
-                            <div class="flex flex-wrap items-center gap-1.5">
-                                <button onclick="openAct155Modal()" class="flex-1 bg-white hover:bg-slate-100 text-jim-navy border border-slate-300 text-[11px] font-bold px-2.5 py-1.5 rounded-lg shadow-sm transition flex items-center justify-center gap-1">
-                                    <i class="fas fa-list-ul text-jim-royal"></i>
-                                    <span>Seksyen Utama</span>
-                                </button>
-                                <a href="IMMIGRATION-ACT-1959-63-PDF.pdf" 
-                                   download="Akta_Imigresen_1959_63_Act_155.pdf"
-                                   onclick="downloadEmbeddedPdf(event, 'act155')"
-                                   class="flex-1 bg-jim-navy hover:bg-jim-royal text-white text-[11px] font-bold px-2.5 py-1.5 rounded-lg shadow-sm transition flex items-center justify-center gap-1">
-                                    <i class="fas fa-download text-amber-300"></i>
-                                    <span>Muat Turun PDF</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
+            <!-- =====================================================================
+     Grid Perundangan Utama (Statut) — Susunan Kemas & Sistematik
+====================================================================== -->
+<div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-6">
+    
+    <!-- Tajuk Bahagian -->
+    <div class="border-b border-slate-100 pb-4">
+        <h3 class="text-base sm:text-lg font-bold text-jim-navy flex items-center gap-2">
+            <i class="fas fa-balance-scale text-jim-royal"></i>
+            <span>1. Statut & Perundangan Utama Pendakwaan Imigresen</span>
+        </h3>
+        <p class="text-xs text-slate-500 mt-1">
+            Disusun mengikut keutamaan statut teras (PDF dilampirkan), undang-undang prosedur & pembuktian, serta perundangan berkaitan.
+        </p>
+    </div>
 
-                    <!-- AKTA 2: AKTA PASPORT 1966 (DILAMPIRKAN DOKUMEN PDF & RINGKASAN) -->
-                    <div class="p-4 rounded-xl bg-blue-50/70 border-2 border-jim-royal/40 hover:border-jim-royal transition flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-2">
-                                <div class="flex items-center gap-1.5">
-                                    <span class="text-[11px] font-bold bg-jim-navy text-white px-2 py-0.5 rounded">AKTA 150</span>
-                                    <span class="text-[10px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">PDF DILAMPIRKAN</span>
-                                </div>
-                                <i class="fas fa-passport text-jim-royal text-xs"></i>
-                            </div>
-                            <h4 class="font-bold text-jim-navy text-sm mb-1.5">Akta Pasport 1966</h4>
-                            <p class="text-xs text-slate-700 leading-relaxed mb-3">
-                                <em>Laws of Malaysia Act 150 (Passports Act 1966 — Reprint 2006)</em>. Mengandungi Seksyen 1 hingga 13 termasuk s.2 (pengemukaan pasport), s.10G (izin mendakwa), s.12(1)(a)–(i), s.12A dan s.12B.
-                            </p>
-                        </div>
-                        <div class="pt-2.5 border-t border-blue-200/80 space-y-2">
-                            <div class="flex items-center justify-between text-[11px]">
-                                <span class="text-slate-600 font-medium"><i class="fas fa-file-pdf text-red-600 mr-1"></i>18 Muka Surat</span>
-                                <button onclick="copyScript('Akta Pasport 1966 (Akta 150)')" class="text-jim-royal font-semibold hover:underline">
-                                    <i class="fas fa-copy mr-1"></i>Salin Nama
-                                </button>
-                            </div>
-                            <div class="flex flex-wrap items-center gap-1.5">
-                                <button onclick="openAct150Modal()" class="flex-1 bg-white hover:bg-slate-100 text-jim-navy border border-slate-300 text-[11px] font-bold px-2.5 py-1.5 rounded-lg shadow-sm transition flex items-center justify-center gap-1">
-                                    <i class="fas fa-list-ul text-jim-royal"></i>
-                                    <span>Seksyen Utama</span>
-                                </button>
-                                <a href="Act 150.pdf" 
-                                   download="Akta_Pasport_1966_Act_150.pdf"
-                                   onclick="downloadEmbeddedPdf(event, 'act150')"
-                                   class="flex-1 bg-jim-navy hover:bg-jim-royal text-white text-[11px] font-bold px-2.5 py-1.5 rounded-lg shadow-sm transition flex items-center justify-center gap-1">
-                                    <i class="fas fa-download text-amber-300"></i>
-                                    <span>Muat Turun PDF</span>
-                                </a>
-                            </div>
-                        </div>
+    <!-- Kumpulan A: Grid Kad Akta (3 Lajur Seragam) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        
+        <!-- 1. AKTA 155 (Teras - PDF Dilampirkan) -->
+        <div class="p-4 rounded-xl bg-blue-50/70 border-2 border-jim-royal/40 hover:border-jim-royal transition flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between mb-2">
+                    <div class="flex items-center gap-1.5">
+                        <span class="text-[11px] font-bold bg-jim-navy text-white px-2 py-0.5 rounded">AKTA 155</span>
+                        <span class="text-[10px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">PDF DILAMPIRKAN</span>
                     </div>
-
-                    <!-- Akta 3 -->
-                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-jim-royal transition flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-2">
-                                <span class="text-[11px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">AKTA 593</span>
-                                <i class="fas fa-scroll text-slate-400 text-xs"></i>
-                            </div>
-                            <h4 class="font-bold text-jim-navy text-sm mb-1.5">Kanun Tatacara Jenayah (KTJ)</h4>
-                            <p class="text-xs text-slate-600 leading-relaxed mb-3">
-                                Panduan prosedur jenayah di mahkamah: Keizinan mendakwa (s.377(b)), penggubalan pertuduhan (s.152–155), tatacara pengakuan salah (s.173(b)), jaminan (s.387/388) dan rayuan (s.307).
-                            </p>
-                        </div>
-                        <div class="pt-2.5 border-t border-slate-200/80 flex items-center justify-between text-[11px]">
-                            <span class="text-slate-500 font-medium">Prosedur Jenayah</span>
-                            <button onclick="copyScript('Kanun Tatacara Jenayah (Akta 593)')" class="text-jim-royal font-semibold hover:underline">
-                                <i class="fas fa-copy mr-1"></i>Salin Nama Akta
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Akta 4 -->
-                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-jim-royal transition flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-2">
-                                <span class="text-[11px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">AKTA 56</span>
-                                <i class="fas fa-file-contract text-slate-400 text-xs"></i>
-                            </div>
-                            <h4 class="font-bold text-jim-navy text-sm mb-1.5">Akta Keterangan 1950</h4>
-                            <p class="text-xs text-slate-600 leading-relaxed mb-3">
-                                Mengatur kebolehterimaan keterangan dokumentar (eksibit pasport, laporan semakan rekod sistem MyIMMs), keterangan lisan saksi, keterangan primer (s.64) dan beban pembuktian.
-                            </p>
-                        </div>
-                        <div class="pt-2.5 border-t border-slate-200/80 flex items-center justify-between text-[11px]">
-                            <span class="text-slate-500 font-medium">Pembuktian & Eksibit</span>
-                            <button onclick="copyScript('Akta Keterangan 1950 (Akta 56)')" class="text-jim-royal font-semibold hover:underline">
-                                <i class="fas fa-copy mr-1"></i>Salin Nama Akta
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Akta 5 -->
-                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-jim-royal transition flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-2">
-                                <span class="text-[11px] font-bold bg-purple-100 text-purple-900 px-2 py-0.5 rounded">AKTA 670</span>
-                                <i class="fas fa-users-slash text-slate-400 text-xs"></i>
-                            </div>
-                            <h4 class="font-bold text-jim-navy text-sm mb-1.5">Akta ATIPSOM 2007</h4>
-                            <p class="text-xs text-slate-600 leading-relaxed mb-3">
-                                Akta Antipemerdagangan Orang dan Antipenyeludupan Migran 2007. Melibatkan kesalahan serius pemerdagangan manusia dan penyeludupan migran (Bahagian III & IIIA).
-                            </p>
-                        </div>
-                        <div class="pt-2.5 border-t border-slate-200/80 flex items-center justify-between text-[11px]">
-                            <span class="text-slate-500 font-medium">Jenayah Rentas Sempadan</span>
-                            <button onclick="copyScript('Akta Antipemerdagangan Orang dan Antipenyeludupan Migran 2007 (Akta 670)')" class="text-jim-royal font-semibold hover:underline">
-                                <i class="fas fa-copy mr-1"></i>Salin Nama Akta
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Peraturan 6 -->
-                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-jim-royal transition flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-2">
-                                <span class="text-[11px] font-bold bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">P.U.(A)</span>
-                                <i class="fas fa-book-open text-slate-400 text-xs"></i>
-                            </div>
-                            <h4 class="font-bold text-jim-navy text-sm mb-1.5">Peraturan-Peraturan Imigresen 1963</h4>
-                            <p class="text-xs text-slate-600 leading-relaxed mb-3">
-                                Perundangan subsidiari di bawah Akta Imigresen 1959/63. Kesalahan lazim termasuk Peraturan 39(b) iaitu melanggar syarat pas, permit atau pas sempadan.
-                            </p>
-                        </div>
-                        <div class="pt-2.5 border-t border-slate-200/80 flex items-center justify-between text-[11px]">
-                            <span class="text-slate-500 font-medium">Peraturan Subsidiari</span>
-                            <button onclick="copyScript('Peraturan-Peraturan Imigresen 1963')" class="text-jim-royal font-semibold hover:underline">
-                                <i class="fas fa-copy mr-1"></i>Salin Nama Peraturan
-                            </button>
-                        </div>
-                    </div>
-
+                    <i class="fas fa-gavel text-jim-royal text-xs"></i>
+                </div>
+                <h4 class="font-bold text-jim-navy text-sm mb-1.5">Akta Imigresen 1959/63</h4>
+                <p class="text-xs text-slate-700 leading-relaxed mb-3">
+                    <em>Laws of Malaysia Act 155 (Immigration Act 1959/63 — Reprint 2006)</em>. Mengandungi 7 Bahagian & 74 Seksyen termasuk s.6(1)(c), s.15(1)(c), s.36, s.40A, s.55A–55E, dan s.56(1)(d).
+                </p>
+            </div>
+            <div class="pt-2.5 border-t border-blue-200/80 space-y-2">
+                <div class="flex items-center justify-between text-[11px]">
+                    <span class="text-slate-600 font-medium"><i class="fas fa-file-pdf text-red-600 mr-1"></i>69 Muka Surat</span>
+                    <button onclick="copyScript('Akta Imigresen 1959/63 (Akta 155)')" class="text-jim-royal font-semibold hover:underline">
+                        <i class="fas fa-copy mr-1"></i>Salin Nama
+                    </button>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                    <button onclick="openAct155Modal()" class="flex-1 bg-white hover:bg-slate-100 text-jim-navy border border-slate-300 text-[11px] font-bold px-2.5 py-1.5 rounded-lg shadow-sm transition flex items-center justify-center gap-1">
+                        <i class="fas fa-list-ul text-jim-royal"></i>
+                        <span>Seksyen Utama</span>
+                    </button>
+                    <a href="IMMIGRATION-ACT-1959-63-PDF.pdf" 
+                       download="Akta_Imigresen_1959_63_Act_155.pdf"
+                       onclick="downloadEmbeddedPdf(event, 'act155')"
+                       class="flex-1 bg-jim-navy hover:bg-jim-royal text-white text-[11px] font-bold px-2.5 py-1.5 rounded-lg shadow-sm transition flex items-center justify-center gap-1">
+                        <i class="fas fa-download text-amber-300"></i>
+                        <span>Muat Turun PDF</span>
+                    </a>
                 </div>
             </div>
+        </div>
+
+        <!-- 2. AKTA 150 (Teras - PDF Dilampirkan) -->
+        <div class="p-4 rounded-xl bg-blue-50/70 border-2 border-jim-royal/40 hover:border-jim-royal transition flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between mb-2">
+                    <div class="flex items-center gap-1.5">
+                        <span class="text-[11px] font-bold bg-jim-navy text-white px-2 py-0.5 rounded">AKTA 150</span>
+                        <span class="text-[10px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">PDF DILAMPIRKAN</span>
+                    </div>
+                    <i class="fas fa-passport text-jim-royal text-xs"></i>
+                </div>
+                <h4 class="font-bold text-jim-navy text-sm mb-1.5">Akta Pasport 1966</h4>
+                <p class="text-xs text-slate-700 leading-relaxed mb-3">
+                    <em>Laws of Malaysia Act 150 (Passports Act 1966 — Reprint 2006)</em>. Mengandungi Seksyen 1 hingga 13 termasuk s.2 (pengemukaan pasport), s.10G (izin mendakwa), s.12(1)(a)–(i), s.12A dan s.12B.
+                </p>
+            </div>
+            <div class="pt-2.5 border-t border-blue-200/80 space-y-2">
+                <div class="flex items-center justify-between text-[11px]">
+                    <span class="text-slate-600 font-medium"><i class="fas fa-file-pdf text-red-600 mr-1"></i>18 Muka Surat</span>
+                    <button onclick="copyScript('Akta Pasport 1966 (Akta 150)')" class="text-jim-royal font-semibold hover:underline">
+                        <i class="fas fa-copy mr-1"></i>Salin Nama
+                    </button>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                    <button onclick="openAct150Modal()" class="flex-1 bg-white hover:bg-slate-100 text-jim-navy border border-slate-300 text-[11px] font-bold px-2.5 py-1.5 rounded-lg shadow-sm transition flex items-center justify-center gap-1">
+                        <i class="fas fa-list-ul text-jim-royal"></i>
+                        <span>Seksyen Utama</span>
+                    </button>
+                    <a href="Act 150.pdf" 
+                       download="Akta_Pasport_1966_Act_150.pdf"
+                       onclick="downloadEmbeddedPdf(event, 'act150')"
+                       class="flex-1 bg-jim-navy hover:bg-jim-royal text-white text-[11px] font-bold px-2.5 py-1.5 rounded-lg shadow-sm transition flex items-center justify-center gap-1">
+                        <i class="fas fa-download text-amber-300"></i>
+                        <span>Muat Turun PDF</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. PERATURAN-PERATURAN IMIGRESEN 1963 -->
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-jim-royal transition flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-[11px] font-bold bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">P.U.(A)</span>
+                    <i class="fas fa-book-open text-slate-400 text-xs"></i>
+                </div>
+                <h4 class="font-bold text-jim-navy text-sm mb-1.5">Peraturan-Peraturan Imigresen 1963</h4>
+                <p class="text-xs text-slate-600 leading-relaxed mb-3">
+                    Perundangan subsidiari di bawah Akta Imigresen 1959/63. Kesalahan lazim termasuk Peraturan 39(b) iaitu melanggar syarat pas, permit atau pas sempadan.
+                </p>
+            </div>
+            <div class="pt-2.5 border-t border-slate-200/80 flex items-center justify-between text-[11px]">
+                <span class="text-slate-500 font-medium">Peraturan Subsidiari</span>
+                <button onclick="copyScript('Peraturan-Peraturan Imigresen 1963')" class="text-jim-royal font-semibold hover:underline">
+                    <i class="fas fa-copy mr-1"></i>Salin Nama Peraturan
+                </button>
+            </div>
+        </div>
+
+        <!-- 4. AKTA 593 (Kanun Tatacara Jenayah) -->
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-jim-royal transition flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-[11px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">AKTA 593</span>
+                    <i class="fas fa-scroll text-slate-400 text-xs"></i>
+                </div>
+                <h4 class="font-bold text-jim-navy text-sm mb-1.5">Kanun Tatacara Jenayah (KTJ)</h4>
+                <p class="text-xs text-slate-600 leading-relaxed mb-3">
+                    Panduan prosedur jenayah di mahkamah: Keizinan mendakwa (s.377(b)), penggubalan pertuduhan (s.152–155), tatacara pengakuan salah (s.173(b)), jaminan (s.387/388) dan rayuan (s.307).
+                </p>
+            </div>
+            <div class="pt-2.5 border-t border-slate-200/80 flex items-center justify-between text-[11px]">
+                <span class="text-slate-500 font-medium">Prosedur Jenayah</span>
+                <button onclick="copyScript('Kanun Tatacara Jenayah (Akta 593)')" class="text-jim-royal font-semibold hover:underline">
+                    <i class="fas fa-copy mr-1"></i>Salin Nama Akta
+                </button>
+            </div>
+        </div>
+
+        <!-- 5. AKTA 56 (Akta Keterangan 1950) -->
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-jim-royal transition flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-[11px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">AKTA 56</span>
+                    <i class="fas fa-file-contract text-slate-400 text-xs"></i>
+                </div>
+                <h4 class="font-bold text-jim-navy text-sm mb-1.5">Akta Keterangan 1950</h4>
+                <p class="text-xs text-slate-600 leading-relaxed mb-3">
+                    Mengatur kebolehterimaan keterangan dokumentar (eksibit pasport, laporan semakan rekod sistem MyIMMs), keterangan lisan saksi, keterangan primer (s.64) dan beban pembuktian.
+                </p>
+            </div>
+            <div class="pt-2.5 border-t border-slate-200/80 flex items-center justify-between text-[11px]">
+                <span class="text-slate-500 font-medium">Pembuktian & Eksibit</span>
+                <button onclick="copyScript('Akta Keterangan 1950 (Akta 56)')" class="text-jim-royal font-semibold hover:underline">
+                    <i class="fas fa-copy mr-1"></i>Salin Nama Akta
+                </button>
+            </div>
+        </div>
+
+        <!-- 6. AKTA 670 (ATIPSOM 2007) -->
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-jim-royal transition flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-[11px] font-bold bg-purple-100 text-purple-900 px-2 py-0.5 rounded">AKTA 670</span>
+                    <i class="fas fa-users-slash text-slate-400 text-xs"></i>
+                </div>
+                <h4 class="font-bold text-jim-navy text-sm mb-1.5">Akta ATIPSOM 2007</h4>
+                <p class="text-xs text-slate-600 leading-relaxed mb-3">
+                    Akta Antipemerdagangan Orang dan Antipenyeludupan Migran 2007. Melibatkan kesalahan serius pemerdagangan manusia dan penyeludupan migran (Bahagian III & IIIA).
+                </p>
+            </div>
+            <div class="pt-2.5 border-t border-slate-200/80 flex items-center justify-between text-[11px]">
+                <span class="text-slate-500 font-medium">Jenayah Rentas Sempadan</span>
+                <button onclick="copyScript('Akta Antipemerdagangan Orang dan Antipenyeludupan Migran 2007 (Akta 670)')" class="text-jim-royal font-semibold hover:underline">
+                    <i class="fas fa-copy mr-1"></i>Salin Nama Akta
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Kumpulan B: Jadual Perbezaan Sanksi Pendakwaan & Izin Dakwa (Lebar Penuh) -->
+    <div class="bg-slate-50/60 rounded-2xl p-5 sm:p-6 border border-slate-200 space-y-4">
+        <div class="border-b border-slate-200 pb-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-jim-gold">Keizinan Bertulis Pendakwa Raya</span>
+                <h4 class="text-base sm:text-lg font-extrabold text-jim-navy mt-0.5">
+                    Perbezaan Sanksi Pendakwaan & Izin Dakwa
+                </h4>
+                <p class="text-xs text-slate-500 mt-0.5">
+                    Kedua-dua dokumen wajib diperoleh sebelum sesuatu kes didakwa di mahkamah.
+                </p>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold bg-amber-50 text-jim-gold border border-amber-200 px-3 py-1.5 rounded-lg self-start">
+                <i class="fas fa-file-signature"></i> PIM Bil. 19/2006
+            </span>
+        </div>
+
+        <div class="overflow-x-auto border border-slate-200 rounded-xl bg-white">
+            <table class="min-w-full divide-y divide-slate-200 text-xs sm:text-sm">
+                <thead class="bg-jim-navy text-white">
+                    <tr>
+                        <th class="px-4 py-3 text-left font-bold w-1/4">Perkara</th>
+                        <th class="px-4 py-3 text-left font-bold w-3/8">Sanksi Pendakwaan (<em>Sanction</em>)</th>
+                        <th class="px-4 py-3 text-left font-bold w-3/8">Izin Dakwa / Pendakwaan (<em>Consent</em>)</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 text-slate-700">
+                    <tr>
+                        <td class="px-4 py-3 font-bold text-jim-navy bg-slate-50/70">Akta Berkaitan</td>
+                        <td class="px-4 py-3">
+                            <span class="inline-block px-2 py-0.5 bg-blue-100 text-jim-royal text-[11px] font-bold rounded mb-1">AKTA 155</span><br>
+                            <strong>Akta Imigresen 1959/63</strong>
+                        </td>
+                        <td class="px-4 py-3">
+                            <span class="inline-block px-2 py-0.5 bg-amber-100 text-amber-900 text-[11px] font-bold rounded mb-1">AKTA 150</span><br>
+                            <strong>Akta Pasport 1966</strong>
+                        </td>
+                    </tr>
+                    <tr class="bg-slate-50/40">
+                        <td class="px-4 py-3 font-bold text-jim-navy bg-slate-50/70">Seksyen Rujukan</td>
+                        <td class="px-4 py-3 font-semibold text-jim-royal">Seksyen 58(2) Akta Imigresen 1959/63</td>
+                        <td class="px-4 py-3 font-semibold text-amber-800">Seksyen 10G(2) Akta Pasport 1966</td>
+                    </tr>
+                    <tr>
+                        <td class="px-4 py-3 font-bold text-jim-navy bg-slate-50/70">Sumber / Pengeluar</td>
+                        <td class="px-4 py-3" colspan="2">
+                            <i class="fas fa-gavel text-jim-gold mr-1.5"></i>
+                            <strong>Pendakwa Raya / Timbalan Pendakwa Raya (TPR)</strong>
+                        </td>
+                    </tr>
+                    <tr class="bg-slate-50/40">
+                        <td class="px-4 py-3 font-bold text-jim-navy bg-slate-50/70">Rujukan Lampiran<br><span class="text-[11px] font-normal text-slate-500">(PIM Bil. 19/2006)</span></td>
+                        <td class="px-4 py-3">
+                            <strong>Lampiran D</strong> <span class="text-xs text-slate-500">(Arahan 5(1))</span>
+                        </td>
+                        <td class="px-4 py-3">
+                            <strong>Lampiran E</strong> <span class="text-xs text-slate-500">(Arahan 5(2))</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="bg-blue-50/70 border-l-4 border-jim-royal p-3.5 rounded-r-xl flex items-start gap-3">
+            <i class="fas fa-info-circle text-jim-royal text-base mt-0.5"></i>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                <strong>Keperluan Prosiding:</strong> Kedua-dua dokumen ini wajib difailkan bersama Kertas Pertuduhan dan <strong>dikemukakan sebagai eksibit</strong> semasa prosiding di mahkamah (contohnya ketika tertuduh mengaku salah) bagi membuktikan bahawa pendakwaan telah mendapat kelulusan sah daripada Pendakwa Raya.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+
+
 
             <!-- Garis Panduan Dalaman & Pautan Agensi -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
